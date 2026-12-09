@@ -21,5 +21,6 @@ Please do not attach real company spreadsheets to a public issue. Describe the f
 
 ## Documents
 
+- [Agent skill for the MCP tools](skill.md): when an AI agent should call each Sheet Sign-off tool, and how to answer with cell evidence
 - [Privacy policy](PRIVACY.md)
 - [Terms of use](TERMS.md)
