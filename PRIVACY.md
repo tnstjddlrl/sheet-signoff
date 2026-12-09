@@ -32,6 +32,10 @@ The app stores data in Forge storage (the `storage:app` permission). Forge stora
 
 The app does not store Atlassian account IDs, names or email addresses. It does not use analytics or tracking.
 
+## Logs
+
+The app writes short messages to the Forge app log when a background check finishes and when something goes wrong, for example when a file cannot be read. A message can include a work item key, an attachment id or a file name. The developer uses these logs only to fix problems. After installing the app, a site admin can turn off the developer's log access, or view and download the logs, at admin.atlassian.com.
+
 ## What the app creates in Jira
 
 The app creates Jira content only when a user clicks a button for it:
